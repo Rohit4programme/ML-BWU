@@ -5,7 +5,7 @@ ML notebooks organized by dataset/topic, renamed by content. Final project is ke
 ## Folder Structure
 
 ```
-D:\ML\
+ML-BWU\
 |-- README.md
 |-- project/
 |   |-- main.ipynb                          # Final project
