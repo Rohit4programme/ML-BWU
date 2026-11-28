@@ -6,23 +6,23 @@ Notebooks renamed by content and grouped by dataset/topic.
 
 ```
 D:\ML\
-â”œâ”€â”€ README.md
-â”œâ”€â”€ iris/
-â”‚   â””â”€â”€ iris_eda_visualizations.ipynb
-â”œâ”€â”€ penguins/
-â”‚   â”œâ”€â”€ 01_penguins_data_cleaning.ipynb
-â”‚   â””â”€â”€ 02_penguins_decision_tree.ipynb
-â”œâ”€â”€ project/
-â”‚   â”œâ”€â”€ main.ipynb                          # Final project
-â”‚   â””â”€â”€ results/
-â”‚       â”œâ”€â”€ titanic_20run_summary.xlsx      # mean metrics per model (20 runs)
-â”‚       â””â”€â”€ titanic_20run_all_runs.xlsx     # per-run metrics (80 runs Ã— 4 models)
-â”œâ”€â”€ shap/
-â”‚   â””â”€â”€ shap_explainer_demo.ipynb
-â””â”€â”€ titanic/
-    â”œâ”€â”€ 01_titanic_data_preprocessing.ipynb
-    â”œâ”€â”€ 02_titanic_model_comparison_20_runs.ipynb
-    â””â”€â”€ 03_titanic_stacking_vs_boosting.ipynb
+|-- README.md
+|-- iris/
+|   |-- iris_eda_visualizations.ipynb
+|-- penguins/
+|   |-- 01_penguins_data_cleaning.ipynb
+|   |-- 02_penguins_decision_tree.ipynb
+|-- project/
+|   |-- main.ipynb                          # Final project
+|   |-- results/
+|       |-- titanic_20run_summary.xlsx      # mean metrics per model (20 runs)
+|       |-- titanic_20run_all_runs.xlsx     # per-run metrics (80 runs x 4 models)
+|-- shap/
+|   |-- shap_explainer_demo.ipynb
+|-- titanic/
+|   |-- 01_titanic_data_preprocessing.ipynb
+|   |-- 02_titanic_model_comparison_20_runs.ipynb
+|   |-- 03_titanic_stacking_vs_boosting.ipynb
 ```
 
 ## Final Project
