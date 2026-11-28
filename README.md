@@ -6,29 +6,29 @@ Notebooks renamed by content and grouped by dataset/topic.
 
 ```
 D:\ML\
-├── README.md
-├── iris/
-│   └── iris_eda_visualizations.ipynb
-├── penguins/
-│   ├── 01_penguins_data_cleaning.ipynb
-│   └── 02_penguins_decision_tree.ipynb
-├── project/
-│   ├── main.ipynb                          # Final project
-│   └── results/
-│       ├── titanic_20run_summary.xlsx      # mean metrics per model (20 runs)
-│       └── titanic_20run_all_runs.xlsx     # per-run metrics (80 runs × 4 models)
-├── shap/
-│   └── shap_explainer_demo.ipynb
-└── titanic/
-    ├── 01_titanic_data_preprocessing.ipynb
-    ├── 02_titanic_model_comparison_20_runs.ipynb
-    └── 03_titanic_stacking_vs_boosting.ipynb
+â”œâ”€â”€ README.md
+â”œâ”€â”€ iris/
+â”‚   â””â”€â”€ iris_eda_visualizations.ipynb
+â”œâ”€â”€ penguins/
+â”‚   â”œâ”€â”€ 01_penguins_data_cleaning.ipynb
+â”‚   â””â”€â”€ 02_penguins_decision_tree.ipynb
+â”œâ”€â”€ project/
+â”‚   â”œâ”€â”€ main.ipynb                          # Final project
+â”‚   â””â”€â”€ results/
+â”‚       â”œâ”€â”€ titanic_20run_summary.xlsx      # mean metrics per model (20 runs)
+â”‚       â””â”€â”€ titanic_20run_all_runs.xlsx     # per-run metrics (80 runs Ã— 4 models)
+â”œâ”€â”€ shap/
+â”‚   â””â”€â”€ shap_explainer_demo.ipynb
+â””â”€â”€ titanic/
+    â”œâ”€â”€ 01_titanic_data_preprocessing.ipynb
+    â”œâ”€â”€ 02_titanic_model_comparison_20_runs.ipynb
+    â””â”€â”€ 03_titanic_stacking_vs_boosting.ipynb
 ```
 
 ## Final Project
 | File | What it contains |
 |---|---|
-| `project/main.ipynb` | Final project — Titanic survival analysis: loads the seaborn Titanic dataset, explores it (`df.info()`, `df.describe()`), trains a Random Forest classifier, and evaluates it with accuracy score, classification report and a confusion-matrix heatmap. |
+| `project/main.ipynb` | Final project â€” Titanic survival analysis: loads the seaborn Titanic dataset, explores it (`df.info()`, `df.describe()`), trains a Random Forest classifier, and evaluates it with accuracy score, classification report and a confusion-matrix heatmap. |
 
 ## titanic/
 | File | What it contains |
@@ -56,4 +56,4 @@ D:\ML\
 | `shap_explainer_demo.ipynb` | Short SHAP snippet that builds a `TreeExplainer` and computes SHAP values for a model and `X_test` (expects both to already exist). |
 
 ## Duplicate check
-All files were compared by MD5 hash — **no exact duplicate files were found**. Some notebooks share similar code patterns (e.g., titanic EDA cells appear in both `main.ipynb` and `02_titanic_model_comparison_20_runs.ipynb`, and SHAP/`TreeExplainer` is used in both `03_titanic_stacking_vs_boosting.ipynb` and `shap/shap_explainer_demo.ipynb`), but each serves a distinct purpose and none were removed.
+All files were compared by MD5 hash â€” **no exact duplicate files were found**. Some notebooks share similar code patterns (e.g., titanic EDA cells appear in both `main.ipynb` and `02_titanic_model_comparison_20_runs.ipynb`, and SHAP/`TreeExplainer` is used in both `03_titanic_stacking_vs_boosting.ipynb` and `shap/shap_explainer_demo.ipynb`), but each serves a distinct purpose and none were removed.
